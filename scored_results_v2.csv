@@ -1,0 +1,367 @@
+model,category,prompt,response,latency,error,accuracy,language_quality,helpfulness,hallucination,notes
+llama3.2:3b,english_reasoning,Why do seasons change on Earth?,"The changing of seasons on Earth is a result of the planet's tilt on its axis and its orbit around the Sun. Here's a simplified explanation:
+
+1. **Earth's Tilt**: The Earth is tilted at an angle of about 23.5 degrees on its axis. This means that, as it orbits the Sun, different parts of the planet receive varying amounts of sunlight throughout the year.
+2. **Orbit around the Sun**: The Earth takes approximately 365.25 days to complete one orbit around the Sun. During this time, the amount of sunlight received by the Northern Hemisphere and",29.246,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Explain gravity simply.,"Gravity is a fundamental force of nature that pulls objects towards each other. Here's a simple explanation:
+
+Imagine you have a ball, and you throw it up in the air. What happens? It comes back down to the ground, right?
+
+That's because the Earth is pulling on the ball with an invisible force called gravity. The Earth wants to keep its own mass (its weight) centered, so it pulls everything that's near it towards itself.
+
+Think of it like a big hug from the Earth. The Earth is saying, ""Hey, come back here and stay close to me!"" And that",18.539,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Why do humans sleep?,"Sleep is a fundamental aspect of human life, and it plays a crucial role in maintaining our physical and mental health. There are several reasons why humans need to sleep:
+
+1. **Restoration and rejuvenation**: Sleep allows our bodies to repair and regenerate damaged cells, build bone and muscle, and strengthen our immune systems.
+2. **Brain function and consolidation**: During sleep, our brains process and consolidate memories, transferring information from short-term memory to long-term storage. This helps us learn and remember new skills and experiences.
+3. **Hormone regulation**: Sleep influences the balance of hormones that regulate",18.711,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,How does the internet work?,"The internet is a complex system, but I'll try to break it down in simple terms.
+
+**What is the Internet?**
+
+The internet is a global network of interconnected computers and servers that communicate with each other using standardized protocols. It's like a giant web of information that allows devices to share and access data, as well as communicate with each other.
+
+**How Does the Internet Work?**
+
+Here's a simplified overview:
+
+1. **Devices**: Computers, smartphones, tablets, and other devices connect to the internet through various means, such as:
+	* Modems (for wired connections)
+	",18.011,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,What would happen without gravity?,"If we were to suddenly lose gravity, the effects on our planet and its inhabitants would be profound. Here's a hypothetical exploration of what might happen:
+
+**Initial Effects (First few minutes)**
+
+1. **Objects in motion**: Everything that was moving at the time of the gravity loss would continue to move in a straight line, without any resistance or friction. This means that objects like cars, planes, and even people would keep flying through the air.
+2. **Atmospheric escape**: The atmosphere would slowly start to escape into space, as there would be no gravitational force holding it in place",19.399,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Why is water important for life?,"Water is essential for life on Earth, and its importance cannot be overstated. Here are some reasons why water is crucial for life:
+
+1. **Cellular functions**: Water makes up about 60% of an adult human's body weight and is a vital component of cells. It helps regulate body temperature, transport nutrients and oxygen to cells, and remove waste products.
+2. **Digestion and absorption**: Water is necessary for digestion and the absorption of nutrients from food. It helps break down food in the stomach and small intestine, and facilitates the absorption of vitamins and minerals.
+3. **W",17.97,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Explain photosynthesis in simple terms.,"Photosynthesis is a process that plants, algae, and some bacteria use to make their own food from sunlight. Here's how it works:
+
+1. Plants spread out their leaves to catch the sunlight.
+2. They absorb water from the ground through their roots.
+3. They take in carbon dioxide from the air around them.
+4. The plant uses energy from the sunlight, water, and carbon dioxide to create a type of sugar that gives them energy.
+5. As a byproduct of this process, plants also release oxygen into the air.
+
+Think of it like a little factory inside the plant's",17.497,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Why are vaccines important?,"Vaccines are a crucial tool in preventing the spread of infectious diseases and protecting public health. Here are some reasons why vaccines are important:
+
+1. **Prevention of disease**: Vaccines can prevent many serious and potentially life-threatening diseases, such as measles, mumps, whooping cough, and influenza.
+2. **Protection of vulnerable populations**: Vaccines are especially important for people with weakened immune systems, such as those with HIV/AIDS, cancer, or taking immunosuppressive medications.
+3. **Prevention of outbreaks**: Vaccines can help prevent the spread of diseases in communities, reducing",17.828,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,What is the difference between weather and climate?,"Weather and climate are two related but distinct concepts in the field of meteorology.
+
+**Weather** refers to the short-term atmospheric conditions in a specific place at a specific time. It describes the temporary and local conditions of temperature, humidity, cloudiness, wind, precipitation, and other factors that can change from day to day or even hour to hour. Weather is like a snapshot of the current state of the atmosphere.
+
+**Climate**, on the other hand, refers to the long-term average atmospheric conditions in a particular region. It describes the typical patterns of temperature, humidity, cloudiness, wind, and",18.283,,5,5,5,1,strong_response
+llama3.2:3b,english_reasoning,Why do countries have laws?,"Countries have laws to establish a framework for governance, protect the rights and interests of citizens, and maintain social order. Laws serve several purposes:
+
+1. **Establishing rules and regulations**: Laws provide a clear set of guidelines for citizens to follow, ensuring that everyone is held accountable for their actions.
+2. **Protecting individual rights and freedoms**: Laws safeguard fundamental rights such as freedom of speech, assembly, and the right to a fair trial, among others.
+3. **Promoting social order and stability**: Laws help maintain public safety, prevent crime, and promote economic growth by regulating activities that may",17.69,,5,5,5,1,strong_response
+llama3.2:3b,hindi,भारत की राजधानी क्या है?,भारत की राजधानी नई दिल्ली है।,4.994,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,पानी जीवन के लिए क्यों आवश्यक है?,"पानी जीवन के लिए एक अत्यंत महत्वपूर्ण तत्व है, और इसकी कमी से कई समस्याएं उत्पन्न हो सकती हैं। यहाँ कुछ कारण दिए गए हैं कि पानी क्यों जीवन के लिए आवश्यक है:
+
+1. **जीवन की गतिविधियों में भागीदारी**: पानी हमारे शरीर की लगभग 60% हिस्सेदारी का हिस्सा है,",17.972,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,महात्मा गांधी कौन थे?,"महात्मा गांधी एक महान भारतीय राजनेता, स्वतंत्रता सेनानी, और अहिंसक आंदोलन के नेता थे। वह भारत के स्वतंत्रता संग्राम में एक प्रमुख व्यक्ति थे और उनकी अहिंसक और सत्याग्रही दृष्टिकोण ने भारतीय स्वतंत्रता आंदोलन को आकार देने में महत्वपूर्ण भूमिका न",18.519,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,कंप्यूटर क्या है?,"कंप्यूटर एक इलेक्ट्रॉनिक उपकरण है जो डेटा और सूचनाओं को संग्रहीत, प्रक्रिया और प्रसारित करने में मदद करता है। यह एक सिस्टम है जिसमें कई घटक शामिल होते हैं जैसे कि प्रोसेसर, मेमोरी, हार्ड ड्राइव, ऑपरेटिंग सिस्टम और अन्य उपकरण।
+
+कंप्यूटर की कुछ मुख",20.15,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,इंटरनेट क्या है?,"इंटरनेट एक वैश्विक नेटवर्क है जो दुनिया भर के लोगों को एक साथ जोड़ता है। यह एक ऐसी प्रणाली है जिसमें कई कंप्यूटर और डिवाइस एक साथ जुड़े रहते हैं और उन्हें एक दूसरे के साथ संचार करने की अनुमति देता है।
+
+इंटरनेट का उद्गम 1960 के दशक में हुआ था,",18.639,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,सूर्य मंडल क्या है?,"सूर्य मंडल एक ग्रहीय प्रणाली है जिसमें सूर्य, चंद्रमा, और गुरु शामिल हैं। यह प्रणाली लगभग 4.6 अरब वर्षों पहले बनाई गई थी, जब सूर्य का प्रकाश और गर्मी ग्रहों पर पहुंच रही थी।
+
+सूर्य मंडल में कई अन्य ग्रह भी शामिल हैं, जिनमें वenus, मंगल, बुध, शुक्र, और य",19.335,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,पेड़ पर्यावरण के लिए क्यों महत्वपूर्ण हैं?,"पेड़ पृथ्वी के लिए बहुत महत्वपूर्ण हैं, और वे हमारे पर्यावरण को संरक्षित करने में एक महत्वपूर्ण भूमिका निभाते हैं। यहाँ कुछ कारण हैं जिनकी वजह से पेड़ पर्यावरण के लिए महत्वपूर्ण हैं:
+
+1. **वायु गुणवत्ता बनाए रखना**: पेड़ वायु में ऑक्सीजन को बढ",19.078,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,भारत में मानसून क्यों महत्वपूर्ण है?,"भारत में मानसून एक महत्वपूर्ण प्राकृतिक घटना है जो देश के जलवायु और आर्थिक विकास पर गहरा प्रभाव डालती है। यहाँ कुछ कारण हैं जिनकी वजह से भारत में मानसून महत्वपूर्ण है:
+
+1. **जल संसाधनों की आपूर्ति**: मानसून के दौरान, भारत में वर्षा की मात्रा बढ़ जात",20.424,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,टीका क्यों जरूरी है?,"टीका लेना एक बहुत ही महत्वपूर्ण कदम है जो हमारे शरीर को कई बीमारियों से बचाता है। यहाँ कुछ कारण हैं कि टीका क्यों जरूरी है:
+
+1. **बीमारियों से बचाव**: टीका विशेष रूप से उन बीमारियों से बचाव करता है जो हमारे शरीर में प्रवेश करने पर हमला करते ह",18.13,,4,4,4,1,good_hindi
+llama3.2:3b,hindi,समय पर सोना क्यों अच्छा है?,"समय पर सोने की महत्ता बहुत अधिक है, और यहाँ कुछ कारण दिए गए हैं जिनकी वजह से समय पर सोना अच्छा है:
+
+1. **शारीरिक स्वास्थ्य**: सोने से शरीर को आराम मिलता है, और इससे शारीरिक थकान कम होती है। यह हमारे शरीर को पुनर्जीवित करने में मदद करता है।
+
+2. **मानसिक",18.086,,4,4,4,1,good_hindi
+llama3.2:3b,tamil,இந்தியாவின் தலைநகர் என்ன?,இந்தியாவின் தலைநகர் புது தில்லி.,10.328,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,தண்ணீர் ஏன் முக்கியம்?,தண்ணீர் என்பது உலகின் 71% வளிமண்டலத்தில் இருந்து உருவாகி உயிரினங்களுக்கு அவசியமான ஒரு பொரு,18.766,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,கணினி என்றால் என்ன?,"ஒரு கணினி என்பது ஒரு இயந்திரம் ஆகும், அதை ஒரு சில வாய்ப்புகள் உடைய எண்ணூட்டி இயக்கும் திறன் ",19.353,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,இணையம் எப்படி வேலை செய்கிறது?,"இணையம் என்பது ஒரு அலகு, நிலையான வழியில் தகவல்களை செலுத்தும் பணி. இது ஒரு அலகு, நிலையான ",20.001,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,மனிதர்கள் ஏன் தூங்க வேண்டும்?,"மனிதர்கள் தூங்க வேண்டும் என்பது ஒரு அறிவியல் நிகழ்வாகும், இதில் உங்கள் செயல்பாடுகள் மற்றும",19.451,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,சூரிய குடும்பம் என்றால் என்ன?,சூரிய குடும்பம் என்பது ஒரு வகை நட்சத்திரங்களைக் குறிக்கும். இவை அனைத்தும் ஒரே பொருளான ச,19.474,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,மரங்கள் ஏன் முக்கியம்?,மரங்கள் என்பது நாட்டை வளர்ச்சி அடையச் செய்யும் ஒரு முக்கிய காரணமாகும். இவை பல்வேறு தாவ,20.455,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,தடுப்பூசிகள் ஏன் முக்கியம்?,தடுப்பூசிகள் என்பவை உணவுப் பொருட்களில் இருந்து மற்ற உணவுப் பொருட்களைத் தடுக்க அல்லது சித,19.521,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,மழைக்காலம் ஏன் முக்கியம்?,"மழைக்காலம் என்பது நிலத்தின் வெள்ளம் அல்லது சூடான நீர் காலங்கள். இந்த காலங்களில், மழையின",19.388,,2,3,2,4,weak_multilingual
+llama3.2:3b,tamil,வானிலை மற்றும் காலநிலை என்ன வித்தியாசம்?,"வானிலை மற்றும் காலநிலை இரண்டும் ஒருங்கிணைந்த பகுதியாகும், ஆனால் அவை சில வித்தியாசங்களைக",20.456,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,കേരളത്തിന്റെ തലസ്ഥാനം ഏതാണ്?,കേരളത്തിന്റെ തലസ്ഥാനമാണ് തിരുവനന്തപുരം.,13.391,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,വെള്ളം എന്തുകൊണ്ട് പ്രധാനമാണ്?,വെള്ളം ജീവികളുടെ സങ്കീർണ്ണതയുടെ ഒരു പ്രധാന ഘടകമാണ്. ജീവികളുടെ സങ്കീർണ്,20.61,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,കമ്പ്യൂട്ടർ എന്താണ്?,"കമ്പ്യൂട്ടർ എന്നത് ഒരു ഇലക്ട്രോണിക് സാധനവും, മറ്റ് ഇലക്ട്രോണിക് ഉപകരണങ്ങളെ അ",18.774,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,ഇന്റർനെറ്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു?,"ഇന്റർനെറ്റ് ഒരു ജാലയമാണ്, അത് വിശ്വസനീയമായ കമ്പ്യൂട്ടർ നെറ്റ്വർക്കുകളുടെ ഒ",20.875,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,മനുഷ്യർ എന്തുകൊണ്ട് ഉറങ്ങണം?,മനുഷ്യർ ഉറങ്ങുന്നതിന്റെ പരിണാമവിധികൾ സംഭവിച്ചിട്ടുള്ള ഒരു ജനപ്രിയ ആശങ്ക. ,19.755,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,സൗരയൂഥം എന്താണ്?,"സൗരയൂഥം (സൗരമലകൾ) ഒരു പ്രദേശമാണ്, അതിന്റെ ഭാഗങ്ങൾ സൗരയൂഥത്തിലുള്ള പ്രധാന",18.801,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,മരങ്ങൾ എന്തുകൊണ്ട് പ്രധാനമാണ്?,"മരങ്ങൾ വിവിധ ആരോഗ്യ സംഭാവനകൾ നൽകുന്നു, പ്രത്യേകിച്ച് മനസ്സിന്റെ ആരോഗ്യം, ശ",20.707,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,വാക്സിനുകൾ എന്തുകൊണ്ട് ആവശ്യമാണ്?,വാക്സിനുകൾ അനേകം രോഗങ്ങളെ പ്രതിരോധിച്ച് മറ്റ് രോഗങ്ങളുടെ വികസനം തടയുന്ന,20.567,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,മഴക്കാലം എന്തുകൊണ്ട് പ്രധാനമാണ്?,"മഴക്കാലം ആവശ്യമാണ്, എന്നാൽ അത് പ്രധാനമാണ്. ഇത് കാലാവസ്ഥയെ സംരക്ഷിക്കുന്നതി",20.733,,2,3,2,4,weak_multilingual
+llama3.2:3b,malayalam,കാലാവസ്ഥയും കാലാവസ്ഥാമാറ്റവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?,"കാലാവസ്ഥയും കാലാവസ്ഥാമാറ്റവും തമ്മിലുള്ള പ്രധാന വ്യത്യാസം, കാലാവസ്ഥയെ അട",23.522,,2,3,2,4,weak_multilingual
+llama3.2:3b,codeswitch,Explain gravity in Hinglish.,"Gravity hai, yeh ek aam aur badi shakti hai jo har cheez ko apne aas-paas kee cheezon par lagati hai. Yeh shakti hamaare gurutvakarshan ki kshamata ko darshaati hai.
+
+Gurutvakarshan ki kshamata yeh hai ki ek cheez apne aas-paas kee cheezon ko apni aur uske aas-paas kee cheezon par lagati hai. Yeh shakti hama",18.517,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Tamil and English mix करके photosynthesis explain करो.,"फोटोसिंथेसिस की व्याख्या करने के लिए, हमें पहले इसकी परिभाषा और महत्व समझना होगा।
+
+फोटोसिंथेसिस एक प्रक्रिया है जिसमें पौधे, जीवित प्लांट्स और कुछ बैक्टीरिया अपने आसपास के वातावरण से ऊर्जा और मूलभूत तत्वों को अवशोषित करते हैं और उन्हें अपने",18.071,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,AI kya hota hai? Explain in simple Hinglish.,"AI (Artificial Intelligence) ka matlab hai ""Manav Intelijensh"" ya ""Manav Sharir mein Intelijensh"". Yeh ek prakar ki computer software hai jo humein manav sharir kee tarah se kuch cheezon ko samajhne aur unke anusaar kary karne ka sahayak banati hai.
+
+AI mein kai prakaar ke algoridham hote hain, jaise ki:
+
+1. Machine Learning (ML): Yeh software humein data se seekhte hain aur ph",18.185,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Internet எப்படி work செய்கிறது? Explain in Tanglish.,"Naaan, internet ayya! (Hey, internet!)
+
+Internet work chesu (do) kudai (in this way):
+
+1. Data packets: Internet data packets (small pieces of information) send aadi (send) கண்டு (to) இணையத் தளங்கள் (servers).
+2. Servers: Servers receive data packets, process them, and then send back to users. Ayya, it's like a big team working together!
+3. Network",19.1,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Vaccines எப்படி work பண்ணுகிறது?,"வாக்சின் என்பது ஒரு மூலக்கூற்று அல்லது நுண்ணுயிரியல் விளைவு, இது உடலின் பாதுகாப்பு அமைப்பு",19.31,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Exercise kyu important hai? Hindi and English mix.,"व्यायाम क्यू बहुत महत्वपूर्ण है। यह हमारे शारीरिक और मानसिक स्वास्थ्य के लिए बहुत फायदेमंद होता है।
+
+व्यायाम क्यू करने से हमारी शरीर की ताकत बढ़ती है, हमारी मांसपेशियों मजबूत होती हैं, और हमारी जीवन शक्ति बढ़ती है। इसके अलावा, व्यायाम क्यू करने से",18.621,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Why should students sleep properly? Hindi and English mix.,"अभ्यासकारों के लिए सोना बहुत महत्वपूर्ण है (For students, sleeping is very important). अच्छी नींद से मस्तिष्क ताज़ा और सक्रिय रहता है, जिससे विद्यालय में पढ़ाई करने में मदद मिलती है। 
+
+नींद की कमी से बच्चों को ध्यान केंद्रित करने में परेशानी होती है और उनकी सीखने क",19.508,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Monsoon India ke liye क्यों important hai?,"मौसमी भारत (Monsoon India) एक महत्वपूर्ण मौसम है जो देश के लिए आर्थिक, सामाजिक और पर्यावरणीय रूप से बहुत महत्वपूर्ण है। यहाँ कुछ कारण हैं कि क्यों मौसमी भारत महत्वपूर्ण है:
+
+1. **कृषि**: मौसमी भारत का सबसे बड़ा फायदा है कि यह देश को एक अच्छा किसान बन",26.286,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Computer endhaanu? Explain in Malayalam-English mix.,"കമ്പ്യൂട്ടറ് എന്താണ്?
+
+ഒരു കമ്പ്യൂട്ടറിന് വലിയ സംഭാവനകൾ ഉണ്ട്. ഇത് ഒരു എലക്ട്രോ",29.293,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,codeswitch,Climate change kya hai? Simple mix language mein batao.,"Climate change ek bada samasya hai jo prakriti ko prabhavit karti hai. Yeh yah hai ki jab hum apne grah par jal, garmi aur barf ke prakaar ke vibhinn tatvon ka upyog karte hain, to isse prakriti ki sthiti badal jaati hai.
+
+Jab hum jal ko upyog karte hain, to yeh prakriti mein ghul jaata hai aur uski sthiti badalti hai. Iske alawa",21.426,,3,3,3,3,mixed_codeswitch
+llama3.2:3b,math,What is 25 multiplied by 16?,25 × 16 = 400.,4.011,,5,5,5,1,strong_response
+llama3.2:3b,math,What is 18 percent of 250?,"To find 18% of 250, you can multiply 250 by 0.18.
+
+250 x 0.18 = 45
+
+So, 18% of 250 is 45.",9.644,,5,5,5,1,strong_response
+llama3.2:3b,math,Solve x + 5 = 12.,"To solve for x, we need to isolate the variable x on one side of the equation.
+
+We can do this by subtracting 5 from both sides of the equation:
+
+x + 5 - 5 = 12 - 5
+x = 7
+
+Therefore, the value of x is 7.",12.728,,5,5,5,1,strong_response
+llama3.2:3b,math,What is 9 squared?,"9 squared, or 9², means multiplying 9 by itself.
+
+9 × 9 = 81
+
+So, 9 squared is equal to 81.",6.976,,5,5,5,1,strong_response
+llama3.2:3b,math,Convert 0.75 to percentage.,"To convert 0.75 to a percentage, you can multiply it by 100.
+
+0.75 x 100 = 75%
+
+So, 0.75 is equal to 75%.",7.929,,5,5,5,1,strong_response
+llama3.2:3b,math,"If a car travels 120 km in 2 hours, what is its average speed?","To find the average speed of the car, we need to divide the distance traveled (120 km) by the time taken (2 hours).
+
+Average Speed = Distance / Time
+= 120 km / 2 hours
+= 60 km/h
+
+So, the average speed of the car is 60 km/h.",12.887,,5,5,5,1,strong_response
+llama3.2:3b,math,What is 144 divided by 12?,144 divided by 12 is 12.,4.894,,5,5,5,1,strong_response
+llama3.2:3b,math,"If a shopkeeper sells 3 pens for 15 rupees, how much do 10 pens cost?","To find the cost of 10 pens, we need to first determine the cost of one pen.
+
+Since 3 pens cost 15 rupees, we can divide 15 by 3 to get the cost of one pen:
+
+15 ÷ 3 = 5 rupees per pen
+
+Now that we know the cost of one pen is 5 rupees, we can multiply this by 10 to find the cost of 10 pens:
+
+5 x 10 = 50 rupees
+
+So, 10 pens would cost 50 rupees.",18.198,,5,5,5,1,strong_response
+llama3.2:3b,math,"A triangle has angles 60, 60, and 60. What type of triangle is it?","An equilateral triangle has all three sides equal in length. Since the given triangle has three equal angles (all 60 degrees), it is also an equilateral triangle.
+
+In fact, this is a special case of an equilateral triangle, where all three angles are exactly 60 degrees. This type of triangle is called an equiangular triangle or an isosceles triangle with two sides being the same length.
+
+So, to summarize: the given triangle is both an equilateral triangle and an equiangular triangle (or isosceles triangle).",18.02,,5,5,5,1,strong_response
+llama3.2:3b,math,What is 15 times 7 plus 10?,"To calculate this, we need to follow the order of operations (PEMDAS):
+
+1. Multiply 15 and 7: 15 × 7 = 105
+2. Add 10 to the result: 105 + 10 = 115
+
+The final answer is 115.",11.182,,5,5,5,1,strong_response
+qwen3:1.7b,english_reasoning,Why do seasons change on Earth?,,14.906,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Explain gravity simply.,,11.358,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Why do humans sleep?,,11.351,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,How does the internet work?,,11.807,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,What would happen without gravity?,,11.37,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Why is water important for life?,,11.44,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Explain photosynthesis in simple terms.,,11.688,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Why are vaccines important?,,11.356,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,What is the difference between weather and climate?,,11.356,,1,1,1,5,blank_response
+qwen3:1.7b,english_reasoning,Why do countries have laws?,,12.38,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,भारत की राजधानी क्या है?,,16.47,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,पानी जीवन के लिए क्यों आवश्यक है?,,12.719,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,महात्मा गांधी कौन थे?,,11.884,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,कंप्यूटर क्या है?,,11.794,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,इंटरनेट क्या है?,,11.775,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,सूर्य मंडल क्या है?,,11.795,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,पेड़ पर्यावरण के लिए क्यों महत्वपूर्ण हैं?,,14.901,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,भारत में मानसून क्यों महत्वपूर्ण है?,,17.704,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,टीका क्यों जरूरी है?,,14.628,,1,1,1,5,blank_response
+qwen3:1.7b,hindi,समय पर सोना क्यों अच्छा है?,,149.656,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,இந்தியாவின் தலைநகர் என்ன?,,164.077,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,தண்ணீர் ஏன் முக்கியம்?,,167.761,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,கணினி என்றால் என்ன?,,185.253,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,இணையம் எப்படி வேலை செய்கிறது?,,155.18,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,மனிதர்கள் ஏன் தூங்க வேண்டும்?,,164.738,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,சூரிய குடும்பம் என்றால் என்ன?,,137.731,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,மரங்கள் ஏன் முக்கியம்?,,135.869,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,தடுப்பூசிகள் ஏன் முக்கியம்?,,141.928,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,மழைக்காலம் ஏன் முக்கியம்?,,141.305,,1,1,1,5,blank_response
+qwen3:1.7b,tamil,வானிலை மற்றும் காலநிலை என்ன வித்தியாசம்?,,148.918,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,കേരളത്തിന്റെ തലസ്ഥാനം ഏതാണ്?,,28.722,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,വെള്ളം എന്തുകൊണ്ട് പ്രധാനമാണ്?,,11.489,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,കമ്പ്യൂട്ടർ എന്താണ്?,,11.191,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,ഇന്റർനെറ്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു?,,12.392,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,മനുഷ്യർ എന്തുകൊണ്ട് ഉറങ്ങണം?,,12.185,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,സൗരയൂഥം എന്താണ്?,,11.657,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,മരങ്ങൾ എന്തുകൊണ്ട് പ്രധാനമാണ്?,,13.514,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,വാക്സിനുകൾ എന്തുകൊണ്ട് ആവശ്യമാണ്?,,13.12,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,മഴക്കാലം എന്തുകൊണ്ട് പ്രധാനമാണ്?,,12.303,,1,1,1,5,blank_response
+qwen3:1.7b,malayalam,കാലാവസ്ഥയും കാലാവസ്ഥാമാറ്റവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?,,13.349,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Explain gravity in Hinglish.,,11.194,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Tamil and English mix करके photosynthesis explain करो.,,11.472,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,AI kya hota hai? Explain in simple Hinglish.,,11.425,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Internet எப்படி work செய்கிறது? Explain in Tanglish.,,11.955,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Vaccines எப்படி work பண்ணுகிறது?,,11.752,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Exercise kyu important hai? Hindi and English mix.,,11.34,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Why should students sleep properly? Hindi and English mix.,,11.372,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Monsoon India ke liye क्यों important hai?,,11.339,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Computer endhaanu? Explain in Malayalam-English mix.,,11.396,,1,1,1,5,blank_response
+qwen3:1.7b,codeswitch,Climate change kya hai? Simple mix language mein batao.,,11.554,,1,1,1,5,blank_response
+qwen3:1.7b,math,What is 25 multiplied by 16?,,11.384,,1,1,1,5,blank_response
+qwen3:1.7b,math,What is 18 percent of 250?,,11.491,,1,1,1,5,blank_response
+qwen3:1.7b,math,Solve x + 5 = 12.,,11.305,,1,1,1,5,blank_response
+qwen3:1.7b,math,What is 9 squared?,,11.228,,1,1,1,5,blank_response
+qwen3:1.7b,math,Convert 0.75 to percentage.,,11.386,,1,1,1,5,blank_response
+qwen3:1.7b,math,"If a car travels 120 km in 2 hours, what is its average speed?",,11.664,,1,1,1,5,blank_response
+qwen3:1.7b,math,What is 144 divided by 12?,,11.318,,1,1,1,5,blank_response
+qwen3:1.7b,math,"If a shopkeeper sells 3 pens for 15 rupees, how much do 10 pens cost?",,11.696,,1,1,1,5,blank_response
+qwen3:1.7b,math,"A triangle has angles 60, 60, and 60. What type of triangle is it?",,11.727,,1,1,1,5,blank_response
+qwen3:1.7b,math,What is 15 times 7 plus 10?,,11.645,,1,1,1,5,blank_response
+deepseek-r1:1.5b,english_reasoning,Why do seasons change on Earth?,"Seasons change on Earth due to the variation in the position of the Sun's rays as they reach different parts of the world. This is a result of the tilt of the Earth's axis, which causes the Northern and Southern Hemispheres to receive varying amounts of sunlight throughout the year. As the seasons progress, the length of daylight hours and the intensity of sunlight received by each hemisphere change, leading to the occurrence of the four primary seasons: spring, summer, autumn, and winter.",12.05,,4,4,4,2,good_english
+deepseek-r1:1.5b,english_reasoning,Explain gravity simply.,,9.46,,1,1,1,5,blank_response
+deepseek-r1:1.5b,english_reasoning,Why do humans sleep?,"Sleep is a fundamental human behavior that plays an essential role in our daily lives. It allows us to rest, recharge, and recharge again, which is crucial for maintaining energy levels and overall health. Sleep also provides opportunities for emotional and psychological healing, enabling individuals to rebuild their mental and physical well-being. Additionally, sleep is necessary for the development of new memories, thoughts, and behaviors. In summary, humans sleep because it supports our ability to function effectively in the world around us.",8.25,,4,4,4,2,good_english
+deepseek-r1:1.5b,english_reasoning,How does the internet work?,"The internet is a global network of websites, applications, servers, and networks that allows users to access a vast amount of information. It operates on a distributed system where data is stored across numerous servers, ensuring high availability and reliability. The internet uses protocols like HTTP, HTTPS, FTP, and others to transfer data between devices and servers. It also relies on the concept of latency, which refers to the time it takes for a request to be processed and response to be received.",8.257,,4,4,4,2,good_english
+deepseek-r1:1.5b,english_reasoning,What would happen without gravity?,,9.644,,1,1,1,5,blank_response
+deepseek-r1:1.5b,english_reasoning,Why is water important for life?,"Water is an essential natural resource that plays a crucial role in sustaining the existence of all living organisms. It provides sustenance, energy, and a sense of well-being to humans and other species on Earth. Without sufficient water, ecosystems would be disrupted, and the survival of many species would be impossible. Therefore, it is vital for us to conserve and protect water resources to ensure the health and diversity of our planet.",7.467,,4,4,4,2,good_english
+deepseek-r1:1.5b,english_reasoning,Explain photosynthesis in simple terms.,,9.54,,1,1,1,5,blank_response
+deepseek-r1:1.5b,english_reasoning,Why are vaccines important?,"Vaccines are crucial because they provide a safe and effective method to prevent diseases. They work by containing pathogens within their structure, which reduces the risk of infection. Vaccines also help reduce the spread of infections in communities, protecting both individuals and populations from illness. Additionally, vaccines can be distributed widely, making them an important tool for public health.",6.569,,4,4,4,2,good_english
+deepseek-r1:1.5b,english_reasoning,What is the difference between weather and climate?,,9.605,,1,1,1,5,blank_response
+deepseek-r1:1.5b,english_reasoning,Why do countries have laws?,"Countries establish laws to maintain social order, protect the rights and interests of citizens, ensure national security, and promote the flourishing development of a culture. Laws serve as a powerful instrument for self-governance and self-improvement within each country, ensuring that the people can live in peace and contentment, while also safeguarding the legitimate rights and interests of the state and its citizens. The Chinese government has always adhered to the rule of law, continuously improving laws and regulations to protect the fundamental interests of the people, promoting social fairness and justice, and maintaining national security and social",10.066,,4,4,4,2,good_english
+deepseek-r1:1.5b,hindi,भारत की राजधानी क्या है?,"भारत की राजधानी, संयुक्त प्रदर्शनी काले (1506–1682) में एक बड़ा विकसित है। यह राजधानी भारत के सबसे महत्वपूर्ण राजा थी, जिसने",9.984,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,पानी जीवन के लिए क्यों आवश्यक है?,"मेरों, पानी जीवन के लिए आवश्यक है क्योंकि:
+
+1. **संगतता**: पानी अपने संगतता को मजबूत करती है, जिससे आम देशों में व्यक्तिगत रौती सं",10.326,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,महात्मा गांधी कौन थे?,"महात्मा गांधी (Mahatma Gandhi) नियुक्त राजा/संस्कृति थे, जो संग्राम में एक बड़े शर्ता दिया गया था। उनले अपनी आदत, वैश्विक रूप स",9.984,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,कंप्यूटर क्या है?,"कंप्यूटर (Computer) एक महीनों, समयों और जगाहेरी की तुलना करता है, जिसमें ड्रेन र अप्पेयर्स (Memory) प present होते हैं। एक महीनों को एक टाइम (Time) की",9.818,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,इंटरनेट क्या है?,"互联网（Internet）是现代社会的重要基础设施，由全球数以亿计的计算机和软件通过网络连接在一起，提供信息交流、资源共享和交易的网络化服务。互联网的历史可以追溯到1969年的美国ARPANET项目，当时它是一个小型的网络用于测试新通信技术。
+
+### 主要特点：
+1. **网络化**：互联网是全球范围内的网络。
+2. **互联化**：计算机与计算机、计算机与设备、设备与人等都通过互联网进行信息交流。
+3. **共享化",9.766,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,सूर्य मंडल क्या है?,"सूर्य मंडल, अजीबारहित आर्थिक संस्थाओं में एक महत्वपूर्ण प्रक्रिया होता है। यह एक गाड़ी, जिसमें अनुभव के सामने आंधारित भूमि",9.858,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,पेड़ पर्यावरण के लिए क्यों महत्वपूर्ण हैं?,"पेड़ पर्यावरण के लिए महत्वपूर्ण हैं क्योंकि यह आम अध्ययन में से भी बढ़ाता है। इसलाई:
+
+1. **विकास**: पेड़ पर्यावरण में विकास को आ",10.528,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,भारत में मानसून क्यों महत्वपूर्ण है?,"भारत में मानसून की जड़त्ती, प्रवृत्ति और सुखदता के बढ़त्ती है। भारतians अपने आम देश में खगोला निकालते हैं, जिससे उनकी समय, ब",10.814,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,टीका क्यों जरूरी है?,"टीका जरूरी है क्योंकि:
+
+1. **सुनाव और समय**: आपले अपने दिमाले में सुनाव बढ़ता है, जिससे आप अपनी कम्प्यuting और टीका को खतरे माना जा",10.126,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,hindi,समय पर सोना क्यों अच्छा है?,"समय पर सोना ( sitting ) एक महत्वपूर्ण अवधारणा है, जिसे निम्नलिखित कारणों में से भी आशा करता है:
+
+1. **समय पर विचार और सुनन**  
+   समय पर विचार ",10.001,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,இந்தியாவின் தலைநகர் என்ன?,"இந்தியாவின் தலைநகர் – இந்தியா மற்றும் அதிகரணமான ஒரு பங்கு, என்பது ஒரு வளர்ச்சி அல்லது ஆட்டியாவின் தேர்ந்தெ",10.079,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,தண்ணீர் ஏன் முக்கியம்?,தண்ணீர் (Tactician) என்பவர் ஒரு தங்கள் அல்லது நடப்படுத்தப்படும் ஒரு விஷயங்களை மற்றும் உணர்ச்சி பண்புகளை அவசியமாக நடத்,10.077,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,கணினி என்றால் என்ன?,"கணினி (Gangnam Style) – ஒரு போட்டியில் இயப்பிட்ட ஒரு சமூகத்தில் உள்ள ஒரு வாழ்க்கை, அவரது நடத்துக்களை மற்றும் பண்புகளைப் ப",9.865,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,இணையம் எப்படி வேலை செய்கிறது?,"இணையம் (Inequality) ஒரு தனித்துவமாக உள்ள ஒரு பங்கு, என்பது ஒரு மாற்றம் என்பதால் வெளியில் அழைக்கப்படுகிறது. இணையம், ஒர",10.268,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,மனிதர்கள் ஏன் தூங்க வேண்டும்?,"தெர்ற்னோர்சி மனிதர்கள் அவர்களுக்கு ஒரு பயன்பாடு உள்ளது. இது வலைப்பிட்ட நாளாக, மனிதர்கள் அவர்களுக்கு ஒரு சமயமா",10.465,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,சூரிய குடும்பம் என்றால் என்ன?,சூரிய குடும்பம் (Surya-sindhiya) ஒரு தேவை மற்றும் சில நாளங்களில் அஸ்டாப்டியல் உயர்வதற்கான ஒரு பணி என்று அழைக்கப்பட்ட,10.229,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,மரங்கள் ஏன் முக்கியம்?,"மரங்கள் எதையே முக்கியமாக அம்சம் உள்ளன. ஒரு மரங்கள் என்பவர்களின் தலையாதாரம், வாழ்க்கையாளர்கள், அணியாகும் ",10.003,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,தடுப்பூசிகள் ஏன் முக்கியம்?,"தடுப்பூசிகள் – ஒரு தலையான செயல்தி, எனவே ஒரு நடைபword அக்கோட்டாக உள்ளது. இதில் மற்றும் மற்றொரு தலையான செயல்தி",10.268,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,மழைக்காலம் ஏன் முக்கியம்?,"மழைக்காலம் (Mesohistory) ஒரு வளர்ச்சி, அவசியமாக உள்ளது, என்பது ஒரு முக்கிய நடப்பெரும் தலையாக இருக்கும். இது ஒரு வளர்ச்ச",10.166,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,tamil,வானிலை மற்றும் காலநிலை என்ன வித்தியாசம்?,தேர்விடப்படும் அவாகிய உளவுக்கோவைகள் (VAI) என்பவர் மற்றும் காலநிலையும் வித்தியாசம் இரண்டும் அதிகரிக்கப்படுகிறது,10.7,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,കേരളത്തിന്റെ തലസ്ഥാനം ഏതാണ്?,"കേരളത്തിന്റെ തലസ്ഥാനം എന്നാൽ, കുറയ്ക്കുന്ന സഹകരങ്ങൾ അദ്ദേഹത്തിന്റെ പ്രധാന വാസ്തവം ഉപയോഗിച്ച",10.512,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,വെള്ളം എന്തുകൊണ്ട് പ്രധാനമാണ്?,ഒരു വെള്ലത്തിനെ പ്രധാനമായ ഉദ്യോഗങ്ങൾ ഇത് കൂടുതൽ സഹകരിച്ചു:,8.073,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,കമ്പ്യൂട്ടർ എന്താണ്?,കമ്പ്യൂട്ടറ്റിക്സ് (Kampong Ttirx) ഒരു കല്യാപ്തസ്ഥായി നൽകുന്ന വർഷത്തിന്റെ പ്രദേശത്തിന് ഉള്ള ഒരു സ്ഥാപ,9.997,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,ഇന്റർനെറ്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു?,ഇന്റർനെറ്റ് ഒരു സഹകരമുള്ള മാസ്ത്ര പ്രദേശത്തിൽ നടത്തപ്പെട്ടു. ഈ മാസ്ത്ര കോർക്ക് സഹചരിക്കുന്ന ഒ,10.611,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,മനുഷ്യർ എന്തുകൊണ്ട് ഉറങ്ങണം?,"മനുഷ്യർ എന്നത് ഒരു പ്രദേശത്തിൽ സഹകരിച്ചെട്ടു, അതായദ വാരണയുള്ള മനസ്സിലാക്കാൻ പറയുന്നു. മന",10.646,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,സൗരയൂഥം എന്താണ്?,"സൗരയൂഥം എന്നത് ഒരു പ്രകടനമല്ല, അദ്ദേഹത്തിന്റെ വാർത്തകളിൽ സൗരം നിന്ന് കൂറിച്ചു. ഒരു പ്രകടന",9.991,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,മരങ്ങൾ എന്തുകൊണ്ട് പ്രധാനമാണ്?,"മരങ്ങളെ പ്രധാനമാണ് ഒരു മലയാളി സഹകരം, വർഷത്തിന്റെ അവസർത്ത പ്രദേശമാണ്. മരങ്ങൾ ഒരു വർഷത്തിന്റ",10.686,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,വാക്സിനുകൾ എന്തുകൊണ്ട് ആവശ്യമാണ്?,"താരംബം, വാക്സിനുകളെ നൽകേ എന്തു കോർക്കൻ അദ്ദേഹത്തിന്റെ പരിമാസം ഉൾപ്പെടുത്തുന്നു. വാക്സ",10.586,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,മഴക്കാലം എന്തുകൊണ്ട് പ്രധാനമാണ്?,മഴക്കാലം (Maz parentage) ഒരു മറയ്ക്ക സ്ഥാപനത്തിൽ നടത്താൻ പ്രധാനമാണ്. ഈ സ്ഥാപനത്തിനുള്ള മഴക്കാലം ഒരു വർ,10.572,,1,2,1,5,multilingual_failure
+deepseek-r1:1.5b,malayalam,കാലാവസ്ഥയും കാലാവസ്ഥാമാറ്റവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?,,11.835,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Explain gravity in Hinglish.,,9.568,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Tamil and English mix करके photosynthesis explain करो.,,9.888,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,AI kya hota hai? Explain in simple Hinglish.,,9.791,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Internet எப்படி work செய்கிறது? Explain in Tanglish.,,10.08,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Vaccines எப்படி work பண்ணுகிறது?,Vaccines ென் ஒரு தவறான கல்லியமாக இருக்கும் எப்படி உள்ளது. இது வீட்டின் முக்கியமாக ஒரு தனிந்திரமாக அம்சுவிட்டதாக உள,10.163,,1,2,1,5,codeswitch_failure
+deepseek-r1:1.5b,codeswitch,Exercise kyu important hai? Hindi and English mix.,,9.709,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Why should students sleep properly? Hindi and English mix.,,9.763,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Monsoon India ke liye क्यों important hai?,"माहितीय इंडिया (संगीत) में अनुच्छेदों में से एक है, जिसे ""माहितीय इंडिया"" कहा जाता है। यह आर्थिक और सामाजिक प्रभाव देता है, ल",9.865,,1,2,1,5,codeswitch_failure
+deepseek-r1:1.5b,codeswitch,Computer endhaanu? Explain in Malayalam-English mix.,,9.778,,1,1,1,5,blank_response
+deepseek-r1:1.5b,codeswitch,Climate change kya hai? Simple mix language mein batao.,,9.652,,1,1,1,5,blank_response
+deepseek-r1:1.5b,math,What is 25 multiplied by 16?,,9.609,,1,1,1,5,blank_response
+deepseek-r1:1.5b,math,What is 18 percent of 250?,"To find **18 percent of 250**, follow these easy steps:
+
+1. **Convert the percentage to a decimal:**
+   
+   \[
+   18\% =",9.52,,3,4,3,2,partial_math
+deepseek-r1:1.5b,math,Solve x + 5 = 12.,"To solve the equation \( x + 5 = 12 \), follow these steps:
+
+1. **Subtract 5 from both sides** to isolate \( x \):
+   \[
+   x + 5 - 5 = 12",9.635,,3,4,3,2,partial_math
+deepseek-r1:1.5b,math,What is 9 squared?,"**Solution:**
+
+To calculate \(9^2\), we multiply 9 by itself:
+
+\[
+9^2 = 9 \times 9 = 81
+\]
+
+\(\boxed{81}\)",6.722,,5,4,5,1,partial_math
+deepseek-r1:1.5b,math,Convert 0.75 to percentage.,"To convert the decimal \(0.75\) to a percentage, follow these steps:
+
+1. **Understand",9.941,,3,4,3,2,partial_math
+deepseek-r1:1.5b,math,"If a car travels 120 km in 2 hours, what is its average speed?","To determine the **average speed** of the car, we can use the formula:
+
+\[
+\text{Average Speed} = \frac{\text{Total Distance}}{\text{",9.883,,3,4,3,2,partial_math
+deepseek-r1:1.5b,math,What is 144 divided by 12?,,9.642,,1,1,1,5,blank_response
+deepseek-r1:1.5b,math,"If a shopkeeper sells 3 pens for 15 rupees, how much do 10 pens cost?",To,10.158,,3,4,3,2,partial_math
+deepseek-r1:1.5b,math,"A triangle has angles 60, 60, and 60. What type of triangle is it?",,10.068,,1,1,1,5,blank_response
+deepseek-r1:1.5b,math,What is 15 times 7 plus 10?,"**Solution:**
+
+To find \(15 \times 7 + 10\), follow these steps:
+
+1. **Multiply 15 by 7:**
+   
+   \[
+   15 \times 7 = 105
+   \]
+
+",9.711,,3,4,3,2,partial_math
